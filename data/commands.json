@@ -1,0 +1,68 @@
+[
+  {
+    "command": "ipconfig",
+    "platform": "Windows",
+    "purpose": "Displays basic IP configuration.",
+    "example": "ipconfig"
+  },
+  {
+    "command": "ipconfig /all",
+    "platform": "Windows",
+    "purpose": "Displays detailed network adapter information.",
+    "example": "ipconfig /all"
+  },
+  {
+    "command": "ping example.com",
+    "platform": "Windows / Linux",
+    "purpose": "Tests whether a host can be reached and measures response time.",
+    "example": "ping example.com"
+  },
+  {
+    "command": "tracert example.com",
+    "platform": "Windows",
+    "purpose": "Shows the route packets take to a destination.",
+    "example": "tracert example.com"
+  },
+  {
+    "command": "traceroute example.com",
+    "platform": "Linux",
+    "purpose": "Shows the route packets take to a destination.",
+    "example": "traceroute example.com"
+  },
+  {
+    "command": "nslookup example.com",
+    "platform": "Windows / Linux",
+    "purpose": "Queries DNS to find information about a domain.",
+    "example": "nslookup example.com"
+  },
+  {
+    "command": "netstat -ano",
+    "platform": "Windows",
+    "purpose": "Shows network connections, listening ports and process IDs.",
+    "example": "netstat -ano"
+  },
+  {
+    "command": "arp -a",
+    "platform": "Windows / Linux",
+    "purpose": "Displays the local ARP cache.",
+    "example": "arp -a"
+  },
+  {
+    "command": "ip addr",
+    "platform": "Linux",
+    "purpose": "Displays network interfaces and IP addresses.",
+    "example": "ip addr"
+  },
+  {
+    "command": "ss -tuln",
+    "platform": "Linux",
+    "purpose": "Lists listening TCP and UDP sockets.",
+    "example": "ss -tuln"
+  },
+  {
+    "command": "hostname",
+    "platform": "Windows / Linux",
+    "purpose": "Displays the computer's host name.",
+    "example": "hostname"
+  }
+]

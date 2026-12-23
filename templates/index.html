@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NETLEARN | Networking & Cybersecurity</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#dashboard"><span class="brand-mark">N</span><span>NET<span class="accent">LEARN</span><small>NETWORKING ACADEMY</small></span></a>
+    <div class="nav-label">LEARN</div>
+    <nav>
+      <a class="nav-link active" href="#dashboard">▦ <span>Dashboard</span></a>
+      <a class="nav-link" href="#ips">◎ <span>IP Address Library</span></a>
+      <a class="nav-link" href="#ports">⇄ <span>Port Library</span></a>
+      <a class="nav-link" href="#tools">⌘ <span>Networking Tools</span></a>
+      <a class="nav-link" href="#commands">▣ <span>Command Library</span></a>
+      <a class="nav-link" href="#quiz">✦ <span>Quiz & Learning</span></a>
+    </nav>
+    <div class="sidebar-bottom"><span class="online-dot"></span> Learning mode active <small>NETLEARN • Local edition</small></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div><div class="eyebrow">CYBERSECURITY LEARNING PORTAL</div><h1 id="page-title">Dashboard</h1></div>
+      <button id="theme-toggle" class="theme-toggle" type="button">☼ <span>Light mode</span></button>
+    </header>
+
+    <section id="dashboard" class="page-section">
+      <div class="hero">
+        <div><div class="eyebrow hero-eyebrow">WELCOME TO NETLEARN</div><h2>Understand the network.<br><span>Strengthen your skills.</span></h2><p>A practical learning space for IP addresses, ports, protocols and everyday networking tools.</p><a class="primary-btn" href="#ips">Start learning <span>→</span></a></div>
+        <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="globe">◎</div><span class="float-tag tag-one">IPv4 / IPv6</span><span class="float-tag tag-two">TCP • UDP</span><span class="float-tag tag-three">DNS</span></div>
+      </div>
+      <div class="stat-grid">
+        <article class="stat-card"><span class="stat-icon cyan">⇄</span><div class="stat-number" id="port-count">—</div><div class="stat-label">Reference ports</div></article>
+        <article class="stat-card"><span class="stat-icon purple">⌘</span><div class="stat-number" id="command-count">—</div><div class="stat-label">Useful commands</div></article>
+        <article class="stat-card"><span class="stat-icon green">◎</span><div class="stat-number">2</div><div class="stat-label">IP versions</div></article>
+        <article class="stat-card"><span class="stat-icon orange">✦</span><div class="stat-number">6</div><div class="stat-label">Learning sections</div></article>
+      </div>
+      <div class="section-heading"><div><div class="eyebrow">QUICK ACCESS</div><h2>Explore NETLEARN</h2></div></div>
+      <div class="quick-grid">
+        <a class="quick-card" href="#ports"><span class="quick-icon cyan">⇄</span><h3>Port Library</h3><p>Find common ports, protocols and services.</p><span class="card-arrow">Explore →</span></a>
+        <a class="quick-card" href="#ips"><span class="quick-icon purple">◎</span><h3>IP Addresses</h3><p>Learn IPv4, IPv6 and private address ranges.</p><span class="card-arrow">Explore →</span></a>
+        <a class="quick-card" href="#tools"><span class="quick-icon green">⌘</span><h3>Networking Tools</h3><p>Try IP checks, subnet calculations and DNS lookup.</p><span class="card-arrow">Explore →</span></a>
+        <a class="quick-card" href="#quiz"><span class="quick-icon orange">✦</span><h3>Test Your Knowledge</h3><p>Practise with a short networking quiz.</p><span class="card-arrow">Start quiz →</span></a>
+      </div>
+    </section>
+
+    <section id="ips" class="page-section">
+      <div class="section-heading"><div><div class="eyebrow">NETWORKING FUNDAMENTALS</div><h2>IP Address Library</h2><p>Learn how devices are identified on a network.</p></div></div>
+      <div class="info-grid">
+        <article class="info-card"><span class="pill">IPv4</span><h3>Internet Protocol version 4</h3><p>Uses 32 bits and is written as four decimal numbers separated by dots.</p><code>192.168.1.10</code></article>
+        <article class="info-card"><span class="pill purple-pill">IPv6</span><h3>Internet Protocol version 6</h3><p>Uses 128 bits and provides a much larger address space.</p><code>2001:db8::1</code></article>
+      </div>
+      <div class="content-card"><h3>Common IPv4 private ranges</h3><p>These ranges are reserved for private networks and are not directly routed on the public internet.</p>
+        <div class="table-wrap"><table><thead><tr><th>Class</th><th>Private range</th><th>Typical use</th></tr></thead><tbody><tr><td>A</td><td>10.0.0.0 – 10.255.255.255</td><td>Large private networks</td></tr><tr><td>B</td><td>172.16.0.0 – 172.31.255.255</td><td>Medium private networks</td></tr><tr><td>C</td><td>192.168.0.0 – 192.168.255.255</td><td>Home and small office networks</td></tr></tbody></table></div>
+        <div class="note">Remember: 127.0.0.1 is the IPv4 loopback address. It refers to your own device.</div>
+      </div>
+    </section>
+
+    <section id="ports" class="page-section">
+      <div class="section-heading"><div><div class="eyebrow">SERVICE REFERENCE</div><h2>Important Ports</h2><p>Search common TCP and UDP ports and understand what they do.</p></div></div>
+      <div class="content-card">
+        <div class="toolbar"><input id="port-search" type="search" placeholder="Search port, service or purpose..."><select id="protocol-filter"><option value="all">All protocols</option><option value="TCP">TCP</option><option value="UDP">UDP</option><option value="TCP/UDP">TCP/UDP</option></select></div>
+        <div class="table-wrap"><table><thead><tr><th>Port</th><th>Protocol</th><th>Service</th><th>Purpose</th></tr></thead><tbody id="ports-body"><tr><td colspan="4">Loading port data...</td></tr></tbody></table></div>
+        <p class="small-muted" id="port-result-count"></p>
+      </div>
+    </section>
+
+    <section id="tools" class="page-section">
+      <div class="section-heading"><div><div class="eyebrow">PRACTICAL UTILITIES</div><h2>Networking Tools</h2><p>Try these tools with example values or your own lab information.</p></div></div>
+      <div class="tool-grid">
+        <article class="content-card tool-card"><span class="tool-symbol cyan">◎</span><h3>IP Address Validator</h3><p>Checks an IPv4 or IPv6 address and identifies its type.</p><label for="ip-input">Enter an IP address</label><input id="ip-input" placeholder="Example: 192.168.1.1"><button class="primary-btn" id="check-ip-btn">Check IP</button><div class="result-box" id="ip-result">Your result will appear here.</div></article>
+        <article class="content-card tool-card"><span class="tool-symbol purple">▦</span><h3>Subnet Calculator</h3><p>Calculates network details from an address and prefix.</p><label for="subnet-input">Network / CIDR</label><input id="subnet-input" placeholder="Example: 192.168.1.0/24"><button class="primary-btn" id="subnet-btn">Calculate subnet</button><div class="result-box" id="subnet-result">Your result will appear here.</div></article>
+        <article class="content-card tool-card"><span class="tool-symbol green">⌕</span><h3>DNS Lookup</h3><p>Looks up IP addresses associated with a domain name.</p><label for="domain-input">Domain name</label><input id="domain-input" placeholder="Example: example.com"><button class="primary-btn" id="dns-btn">Look up domain</button><div class="result-box" id="dns-result">Your result will appear here.</div></article>
+      </div>
+      <div class="note">DNS lookup requires an internet connection. Only look up domains you have a legitimate reason to investigate. The IP and subnet tools work locally.</div>
+    </section>
+
+    <section id="commands" class="page-section">
+      <div class="section-heading"><div><div class="eyebrow">PRACTICAL LEARNING</div><h2>Networking Commands</h2><p>Common commands for Windows and Linux.</p></div></div>
+      <div class="content-card"><div class="toolbar"><input id="command-search" placeholder="Search commands..."><select id="platform-filter"><option value="all">All platforms</option><option>Windows</option><option>Linux</option><option>Windows / Linux</option></select></div><div id="commands-list" class="command-list">Loading commands...</div></div>
+    </section>
+
+    <section id="quiz" class="page-section">
+      <div class="section-heading"><div><div class="eyebrow">CHECK YOUR KNOWLEDGE</div><h2>Networking Quiz</h2><p>Answer five questions and check your score.</p></div></div>
+      <div class="content-card quiz-card"><div class="quiz-top"><span class="pill">QUICK QUIZ</span><span id="quiz-progress">Question 1 of 5</span></div><div class="progress-track"><div id="progress-fill"></div></div><h3 id="question-text"></h3><div id="answer-options" class="answer-options"></div><div id="quiz-feedback" class="quiz-feedback"></div><div class="quiz-actions"><button class="secondary-btn" id="next-question" disabled>Next question →</button></div></div>
+    </section>
+
+    <footer>NETLEARN <span>•</span> Built for networking and cybersecurity learning <span class="footer-right">Educational use</span></footer>
+  </main>
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

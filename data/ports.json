@@ -1,0 +1,156 @@
+[
+  {
+    "port": 20,
+    "protocol": "TCP",
+    "service": "FTP Data",
+    "purpose": "Transfers file data using FTP.",
+    "category": "File transfer"
+  },
+  {
+    "port": 21,
+    "protocol": "TCP",
+    "service": "FTP Control",
+    "purpose": "Controls an FTP file-transfer session. FTP is not encrypted by default.",
+    "category": "File transfer"
+  },
+  {
+    "port": 22,
+    "protocol": "TCP",
+    "service": "SSH",
+    "purpose": "Secure remote login and command-line access.",
+    "category": "Remote access"
+  },
+  {
+    "port": 23,
+    "protocol": "TCP",
+    "service": "Telnet",
+    "purpose": "Remote terminal access without encryption; avoid on untrusted networks.",
+    "category": "Remote access"
+  },
+  {
+    "port": 25,
+    "protocol": "TCP",
+    "service": "SMTP",
+    "purpose": "Transfers email between mail servers.",
+    "category": "Email"
+  },
+  {
+    "port": 53,
+    "protocol": "TCP/UDP",
+    "service": "DNS",
+    "purpose": "Resolves domain names to IP addresses. UDP is common; TCP is also used.",
+    "category": "Network"
+  },
+  {
+    "port": 67,
+    "protocol": "UDP",
+    "service": "DHCP Server",
+    "purpose": "Receives DHCP requests from clients.",
+    "category": "Network"
+  },
+  {
+    "port": 68,
+    "protocol": "UDP",
+    "service": "DHCP Client",
+    "purpose": "Receives DHCP responses from a server.",
+    "category": "Network"
+  },
+  {
+    "port": 80,
+    "protocol": "TCP",
+    "service": "HTTP",
+    "purpose": "Unencrypted web traffic.",
+    "category": "Web"
+  },
+  {
+    "port": 110,
+    "protocol": "TCP",
+    "service": "POP3",
+    "purpose": "Retrieves email from a mail server.",
+    "category": "Email"
+  },
+  {
+    "port": 123,
+    "protocol": "UDP",
+    "service": "NTP",
+    "purpose": "Synchronises computer clocks over a network.",
+    "category": "Network"
+  },
+  {
+    "port": 143,
+    "protocol": "TCP",
+    "service": "IMAP",
+    "purpose": "Accesses and manages email stored on a mail server.",
+    "category": "Email"
+  },
+  {
+    "port": 161,
+    "protocol": "UDP",
+    "service": "SNMP",
+    "purpose": "Monitors and manages network devices.",
+    "category": "Network"
+  },
+  {
+    "port": 443,
+    "protocol": "TCP",
+    "service": "HTTPS",
+    "purpose": "Encrypted web traffic using TLS.",
+    "category": "Web"
+  },
+  {
+    "port": 445,
+    "protocol": "TCP",
+    "service": "SMB",
+    "purpose": "File and printer sharing on many Windows networks.",
+    "category": "File sharing"
+  },
+  {
+    "port": 587,
+    "protocol": "TCP",
+    "service": "SMTP Submission",
+    "purpose": "Common port for authenticated email submission.",
+    "category": "Email"
+  },
+  {
+    "port": 993,
+    "protocol": "TCP",
+    "service": "IMAPS",
+    "purpose": "IMAP over TLS.",
+    "category": "Email"
+  },
+  {
+    "port": 995,
+    "protocol": "TCP",
+    "service": "POP3S",
+    "purpose": "POP3 over TLS.",
+    "category": "Email"
+  },
+  {
+    "port": 3306,
+    "protocol": "TCP",
+    "service": "MySQL",
+    "purpose": "Default MySQL database service port.",
+    "category": "Database"
+  },
+  {
+    "port": 3389,
+    "protocol": "TCP/UDP",
+    "service": "RDP",
+    "purpose": "Microsoft Remote Desktop Protocol.",
+    "category": "Remote access"
+  },
+  {
+    "port": 5432,
+    "protocol": "TCP",
+    "service": "PostgreSQL",
+    "purpose": "Default PostgreSQL database service port.",
+    "category": "Database"
+  },
+  {
+    "port": 8080,
+    "protocol": "TCP",
+    "service": "HTTP Alternate",
+    "purpose": "Often used by web apps, development servers and proxies.",
+    "category": "Web"
+  }
+]
